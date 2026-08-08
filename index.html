@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestão | Cadastro de Itens</title>
+  <meta name="description" content="Interface de cadastro e visualização de itens de um sistema de gestão.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="cabecalho">
+    <h1>Sistema de Gestão</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#cadastro">Cadastro</a></li>
+        <li><a href="#listagem">Itens Cadastrados</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <section id="cadastro" aria-labelledby="titulo-cadastro">
+      <h2 id="titulo-cadastro">Cadastro de Item</h2>
+
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Dados do item</legend>
+
+          <div class="campo">
+            <label for="nome">Nome do item</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+
+          <div class="campo">
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria">
+              <option value="material">Material</option>
+              <option value="equipamento">Equipamento</option>
+              <option value="servico">Serviço</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" name="quantidade" min="0" required>
+          </div>
+
+          <div class="campo">
+            <label for="data-entrada">Data de entrada</label>
+            <input type="date" id="data-entrada" name="data-entrada">
+          </div>
+
+          <div class="campo campo-largo">
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes" name="observacoes" rows="3"></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit">Cadastrar item</button>
+      </form>
+    </section>
+
+    <section id="listagem" aria-labelledby="titulo-listagem">
+      <h2 id="titulo-listagem">Itens Cadastrados</h2>
+
+      <div class="tabela-wrapper">
+        <table>
+          <caption>Lista de itens atualmente cadastrados no sistema</caption>
+          <thead>
+            <tr>
+              <th scope="col">Nome</th>
+              <th scope="col">Categoria</th>
+              <th scope="col">Quantidade</th>
+              <th scope="col">Data de entrada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cadeira de escritório</td>
+              <td>Equipamento</td>
+              <td>12</td>
+              <td>05/08/2026</td>
+            </tr>
+            <tr>
+              <td>Papel A4</td>
+              <td>Material</td>
+              <td>300</td>
+              <td>02/08/2026</td>
+            </tr>
+            <tr>
+              <td>Manutenção de rede</td>
+              <td>Serviço</td>
+              <td>1</td>
+              <td>28/07/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <aside aria-labelledby="titulo-resumo">
+        <h3 id="titulo-resumo">Resumo</h3>
+        <p>Total de itens cadastrados: <strong>3</strong></p>
+      </aside>
+    </section>
+
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre este sistema</h2>
+      <article>
+        <p>
+          Esta interface é um protótipo didático de cadastro e visualização de dados,
+          desenvolvido com HTML5 e CSS3 seguindo boas práticas de estrutura semântica
+          e responsividade.
+        </p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2026 Sistema de Gestão — Projeto acadêmico</p>
+  </footer>
+
+</body>
+</html>
